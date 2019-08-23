@@ -1,5 +1,9 @@
 ### New Features and Fixes - v1
-The following features and fixes have been added to the ETH version of Datashot during 2016-2018 and have been released and are currently running in production at the ETH Entomological Collection:
+The following features and fixes have been added to the ETH version of Datashot during 2016-2018 and have been released and are currently running in production at the ETH Entomological Collection.
+
+The original version of DataShot was developed at Harvard University and can be found here:
+https://github.com/MCZbase/DataShot_DesktopApp
+
 1. Configuration changes
 Some changes were made to the pom.xml file to use different versions of libraries than originally specified. Tesseract was also disabled from the properties configuration file among other things. An ETH specific regex expression was also added to the properties file to deal with ETH specific image names. 
 2. EXIF handling
