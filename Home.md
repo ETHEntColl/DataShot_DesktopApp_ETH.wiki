@@ -1,4 +1,4 @@
-### New Features and Fixes - v1
+### New Features and Fixes
 The following features and fixes have been added to the ETH version of Datashot during 2016-2018 and have been released and are currently running in production at the ETH Entomological Collection.
 
 The original version of DataShot was developed at Harvard University and can be found here:
@@ -27,8 +27,8 @@ Rearrange columns in the search table
 13. Feature: delete specimen
 There was not a way to delete a specimen from Datashot, we needed to do it manually. This feature was added, so that a specimen and all related data can be deleted, with the appropriate warnings and confirmations.
 
-### Unreleased Features - v2
-The following features and fixes have been added to the ETH version of Datashot during 2018-2019 and have been tested and approved by the ETH Entomological Collection but remain unreleased, and are not running in production
+### Unreleased Features
+The following features and fixes have been added to the ETH version of Datashot during 2018-2019 and have not been released in production at the ETH Entomological collection
 1. Feature: Copy from Previous 
 After saving a record and moving to the next one, copy over circa 30 fields excluding taxonomic information, and additionally, copy complex table components, specimen parts, numbers, collectors, Dets & Georeferences. This is done by pressing a button “copy previous”
 2. Feature: Copy from Previous Taxon 
